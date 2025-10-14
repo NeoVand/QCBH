@@ -1,0 +1,297 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{Abbott2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=4620614ad34308ab8c2ee8d4a7df43d7}{%
+           family={Abbott},
+           familyi={A\bibinitperiod},
+           given={B.\bibnamedelimi P.},
+           giveni={B\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=38026ba4ee6b102b47bf3ffb41325c8f}{%
+           family={al.},
+           familyi={a\bibinitperiod},
+           prefix={et},
+           prefixi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{fullhash}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{fullhashraw}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{bibnamehash}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{authorbibnamehash}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{authornamehash}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{authorfullhash}{ede4f0f3cf7db35458435c608307f44f}
+      \strng{authorfullhashraw}{ede4f0f3cf7db35458435c608307f44f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Phys. Rev. Lett.}
+      \field{title}{GW170817: Measurements of neutron star radii and equation of state}
+      \field{volume}{121}
+      \field{year}{2018}
+      \field{pages}{161101}
+      \range{pages}{1}
+    \endentry
+    \entry{Antoniadis2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=552cb197c51c463bcfd99c69db2377b5}{%
+           family={Antoniadis},
+           familyi={A\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=38026ba4ee6b102b47bf3ffb41325c8f}{%
+           family={al.},
+           familyi={a\bibinitperiod},
+           prefix={et},
+           prefixi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{fullhash}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{fullhashraw}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{bibnamehash}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{authorbibnamehash}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{authornamehash}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{authorfullhash}{d7afc46bd903fd3d46e10d13e12ce125}
+      \strng{authorfullhashraw}{d7afc46bd903fd3d46e10d13e12ce125}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science}
+      \field{title}{A Massive Pulsar in a Compact Relativistic Binary}
+      \field{volume}{340}
+      \field{year}{2013}
+      \field{pages}{1233232}
+      \range{pages}{1}
+    \endentry
+    \entry{Demorest2010}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=884830628660d23d407048795effd02f}{%
+           family={Demorest},
+           familyi={D\bibinitperiod},
+           given={P.\bibnamedelimi B.},
+           giveni={P\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=f21f8555ff15424e8a4f3a23e2c3236a}{%
+           family={Pennucci},
+           familyi={P\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=ec7105bd794c0bf29b2a6b451e02c4e7}{%
+           family={Ransom},
+           familyi={R\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=493896c428409de85c29eedc23d1379b}{%
+           family={Roberts},
+           familyi={R\bibinitperiod},
+           given={M.\bibnamedelimi S.\bibnamedelimi E.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{c57c044a79f8008112b275be82bec657}
+      \strng{fullhash}{aec20a94eab5427a1ad32a7cd952c30c}
+      \strng{fullhashraw}{aec20a94eab5427a1ad32a7cd952c30c}
+      \strng{bibnamehash}{c57c044a79f8008112b275be82bec657}
+      \strng{authorbibnamehash}{c57c044a79f8008112b275be82bec657}
+      \strng{authornamehash}{c57c044a79f8008112b275be82bec657}
+      \strng{authorfullhash}{aec20a94eab5427a1ad32a7cd952c30c}
+      \strng{authorfullhashraw}{aec20a94eab5427a1ad32a7cd952c30c}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{A two-solar-mass neutron star measured using Shapiro delay}
+      \field{volume}{467}
+      \field{year}{2010}
+      \field{pages}{1081\bibrangedash 1083}
+      \range{pages}{3}
+    \endentry
+    \entry{Miller2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b456a63d556382c2d66fae5d7138cf55}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={M.\bibnamedelimi C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=38026ba4ee6b102b47bf3ffb41325c8f}{%
+           family={al.},
+           familyi={a\bibinitperiod},
+           prefix={et},
+           prefixi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{fullhash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{fullhashraw}{3c25ab64498c56775ef167360cbd6321}
+      \strng{bibnamehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authorbibnamehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authornamehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authorfullhash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authorfullhashraw}{3c25ab64498c56775ef167360cbd6321}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Astrophys. J. Lett.}
+      \field{title}{PSR J0030+0451 Mass and Radius from NICER Data and Implications for the Dense Matter Equation of State}
+      \field{volume}{887}
+      \field{year}{2019}
+      \field{pages}{L24}
+      \range{pages}{1}
+    \endentry
+    \entry{Miller2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b456a63d556382c2d66fae5d7138cf55}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={M.\bibnamedelimi C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=38026ba4ee6b102b47bf3ffb41325c8f}{%
+           family={al.},
+           familyi={a\bibinitperiod},
+           prefix={et},
+           prefixi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{fullhash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{fullhashraw}{3c25ab64498c56775ef167360cbd6321}
+      \strng{bibnamehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authorbibnamehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authornamehash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authorfullhash}{3c25ab64498c56775ef167360cbd6321}
+      \strng{authorfullhashraw}{3c25ab64498c56775ef167360cbd6321}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Astrophys. J. Lett.}
+      \field{title}{The Radius of PSR J0740+6620 from NICER and XMM-Newton Data}
+      \field{volume}{918}
+      \field{year}{2021}
+      \field{pages}{L28}
+      \range{pages}{1}
+    \endentry
+    \entry{Raaijmakers2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=921168b04d3fe232b661745b1697beed}{%
+           family={Raaijmakers},
+           familyi={R\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=38026ba4ee6b102b47bf3ffb41325c8f}{%
+           family={al.},
+           familyi={a\bibinitperiod},
+           prefix={et},
+           prefixi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{fullhash}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{fullhashraw}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{bibnamehash}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{authorbibnamehash}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{authornamehash}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{authorfullhash}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \strng{authorfullhashraw}{8a57d41fc5e0b8f4b486b59a7f24a761}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Astrophys. J. Lett.}
+      \field{title}{Constraining the dense matter equation of state with NICER: PSR J0740+6620}
+      \field{volume}{918}
+      \field{year}{2021}
+      \field{pages}{L29}
+      \range{pages}{1}
+    \endentry
+    \entry{Riley2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=bfb1693ad36df812c0d12cd3bdf1af61}{%
+           family={Riley},
+           familyi={R\bibinitperiod},
+           given={T.\bibnamedelimi E.},
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=38026ba4ee6b102b47bf3ffb41325c8f}{%
+           family={al.},
+           familyi={a\bibinitperiod},
+           prefix={et},
+           prefixi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{fullhash}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{fullhashraw}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{bibnamehash}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{authorbibnamehash}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{authornamehash}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{authorfullhash}{c04a2691d470a2a954dfc489c3a566be}
+      \strng{authorfullhashraw}{c04a2691d470a2a954dfc489c3a566be}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Astrophys. J. Lett.}
+      \field{title}{A NICER View of PSR J0030+0451: Millisecond Pulsar Parameter Estimation}
+      \field{volume}{887}
+      \field{year}{2019}
+      \field{pages}{L21}
+      \range{pages}{1}
+    \endentry
+    \entry{ShapiroTeukolsky}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=1a145815ce99c448bc55ec6b504142f7}{%
+           family={Shapiro},
+           familyi={S\bibinitperiod},
+           given={S.\bibnamedelimi L.},
+           giveni={S\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=909e73306760fe22c4cc8befd794a3b3}{%
+           family={Teukolsky},
+           familyi={T\bibinitperiod},
+           given={S.\bibnamedelimi A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{46c04e9416c4340b55afc6174efcc495}
+      \strng{fullhash}{46c04e9416c4340b55afc6174efcc495}
+      \strng{fullhashraw}{46c04e9416c4340b55afc6174efcc495}
+      \strng{bibnamehash}{46c04e9416c4340b55afc6174efcc495}
+      \strng{authorbibnamehash}{46c04e9416c4340b55afc6174efcc495}
+      \strng{authornamehash}{46c04e9416c4340b55afc6174efcc495}
+      \strng{authorfullhash}{46c04e9416c4340b55afc6174efcc495}
+      \strng{authorfullhashraw}{46c04e9416c4340b55afc6174efcc495}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Black Holes, White Dwarfs, and Neutron Stars}
+      \field{year}{1983}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
